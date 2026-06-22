@@ -2,7 +2,7 @@
 name = "fastapi-ai-agent"
 version = "0.1.0"
 description = ""
-authors = ["mazzasaverio <saverio3107@gmail.com>"]
+authors = ["leeparnell74 <leeparnell74@gmail.com>"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
